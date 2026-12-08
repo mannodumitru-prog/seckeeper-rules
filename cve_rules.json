@@ -1,8 +1,8 @@
 {
     "meta": {
         "version": "1.0.0",
-        "total_rules": 9455,
-        "last_updated": "2026-12-06",
+        "total_rules": 9525,
+        "last_updated": "2026-12-08",
         "filter": {
             "year_gte": 2016,
             "cvss_v3_gte": 7.0
@@ -8766,6 +8766,104 @@
                 "https://git.kernel.org/stable/c/e18dac856ce469655ad93fb40a08b6bd8230eb25",
                 "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143156.json",
                 "https://nvd.nist.gov/vuln/detail/CVE-2026-143156",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143522",
+            "cvss_score": 9.8,
+            "severity": "critical",
+            "description": "net: prevent receive header offset overflow during decapsulation",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "3.11.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/24c33bbd11c6f0a6d10a445d91d8e38051224610",
+                "https://git.kernel.org/stable/c/28393c7f1c07d4877312572234b2b9f7a82c7fe7",
+                "https://git.kernel.org/stable/c/b10c986f1769287270de248548476f6dc2275d59",
+                "https://git.kernel.org/stable/c/b9a3f7f7e5968c790fa6f18879d1bdedc0f74592",
+                "https://git.kernel.org/stable/c/ba32c1eb980074198d4eb217611729b4cda47745",
+                "https://git.kernel.org/stable/c/de0c4883934faafed8f6e3bcf70dcc3b25d0b736",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143522.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143522",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143754",
+            "cvss_score": 9.8,
+            "severity": "critical",
+            "description": "net: bcm4908_enet: order the TX ring index accesses",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0cc52e5ddb0ef728526fb474946cca65e37611f9",
+                "https://git.kernel.org/stable/c/8d3e24a0dda4e3469eed7db4c31deae0276eedba",
+                "https://git.kernel.org/stable/c/a99f2a510387c5b761330eba33bab0d415d02d0b",
+                "https://git.kernel.org/stable/c/be7676f0afe95da317af229f83ad3de5ba6d679f",
+                "https://git.kernel.org/stable/c/c13f71581a0b6125a53598a2b103d3ba22938487",
+                "https://git.kernel.org/stable/c/ebe31472ad0a08e19a31a6647b99c6b51f90026c",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143754.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143754",
                 "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
             ],
             "verification_method": "version_match",
@@ -23714,6 +23812,55 @@
             "offline_supported": true
         },
         {
+            "cve_id": "CVE-2026-143551",
+            "cvss_score": 9.4,
+            "severity": "critical",
+            "description": "RDMA/srpt: widen the indirect RDMA context counters",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/013eb66a8ef25ef531bf41d79815948ab4938571",
+                "https://git.kernel.org/stable/c/543dcbf914a681abd984f5bf8aea9f087f8bcc4e",
+                "https://git.kernel.org/stable/c/61b96700ecbbcd44cd7036c759df7cd12e684d86",
+                "https://git.kernel.org/stable/c/71dd4f0bc1732c9b58379b9b5827e10bc7c6859a",
+                "https://git.kernel.org/stable/c/cec10eab37a9a76c125a18821f4deae0d12c22c5",
+                "https://git.kernel.org/stable/c/eafafeb2f9cf99f044729ea5747771fd614a1ef8",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143551.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143551",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
             "cve_id": "CVE-2026-31448",
             "severity": "critical",
             "cvss_score": 9.4,
@@ -36734,6 +36881,172 @@
                 "https://git.kernel.org/stable/c/84b92e0533a6b97b3c734dd0b145a2074da8ac67",
                 "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143068.json",
                 "https://nvd.nist.gov/vuln/detail/CVE-2026-143068",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143506",
+            "cvss_score": 8.8,
+            "severity": "high",
+            "description": "smb: client: do not let the server grow a write subrequest",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.10.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/583484a3f8fe709e41f77bfc1542bf45b0245c11",
+                "https://git.kernel.org/stable/c/669c028ac8c5d430ca15f53c96dd9ca6399bf7ae",
+                "https://git.kernel.org/stable/c/f834c81f108f8bdb0e3aa8375a536fb6dda56c70",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143506.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143506",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143572",
+            "cvss_score": 8.8,
+            "severity": "high",
+            "description": "KVM: PPC: Book3S HV: Ensure that calls to idr_alloc are synchronized",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.19.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/16146e495a07ce436c09ce8bea2a903cc22d96a2",
+                "https://git.kernel.org/stable/c/459bd638f1bcc07959648bc04bf1bdf66b4de642",
+                "https://git.kernel.org/stable/c/744527bcb637f2d587dfae58558dce223eb8334d",
+                "https://git.kernel.org/stable/c/9f059fcd27d56f18f1ef440274d9ea313eb91cbe",
+                "https://git.kernel.org/stable/c/d8c6ab0aeeca7cc2adfcf0ce1f796c6a86314ec0",
+                "https://git.kernel.org/stable/c/e10943e18823d286e09f3fa7857c87fef60627bd",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143572.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143572",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143786",
+            "cvss_score": 8.8,
+            "severity": "high",
+            "description": "scsi: lpfc: Fix race conditions in ELS retry handling",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "2.6.25"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/512335145052a9b2e264666ba045d7d5a110ca5e",
+                "https://git.kernel.org/stable/c/5d3121d7218b49b4861c95353ff37d1ef1deb868",
+                "https://git.kernel.org/stable/c/7470a1f2a84d68d177560b78388e640771b6b94a",
+                "https://git.kernel.org/stable/c/a85a3621b9e7a0ca276a87ff943ffdd56a195485",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143786.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143786",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-145918",
+            "cvss_score": 8.8,
+            "severity": "high",
+            "description": "ksmbd: pin parent dentries in SMB2 CREATE ACL path",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.15.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0383a66dabd7aa06237b9b24713c03656abeffe4",
+                "https://git.kernel.org/stable/c/0856b6cecd650eb1bceb293df1636c1aca72ac9e",
+                "https://git.kernel.org/stable/c/19dd3461ee0ee4f2cefe345394bb495b02b3efdc",
+                "https://git.kernel.org/stable/c/5422dc4869b1fc71984708e87155c448242a1802",
+                "https://git.kernel.org/stable/c/6a81299878ff576ea819f248523774b434f59df2",
+                "https://git.kernel.org/stable/c/72cf184a64efa1fc79613e33c3a7be642ed7a2bf",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/145xxx/CVE-2026-145918.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-145918",
                 "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
             ],
             "verification_method": "version_match",
@@ -58322,6 +58635,55 @@
             "offline_supported": true
         },
         {
+            "cve_id": "CVE-2026-143540",
+            "cvss_score": 8.2,
+            "severity": "high",
+            "description": "scsi: sd_zbc: Cap zone report count by buffer size",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.5.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/57d435a9bbed487ff86d4870239c8289ddfa7332",
+                "https://git.kernel.org/stable/c/612293fb469c81408829e6325bae25725968986f",
+                "https://git.kernel.org/stable/c/68010fb03ea081e5ae9a2af20b0516668154e946",
+                "https://git.kernel.org/stable/c/8f6e01d65fc5405d6a0f034c006cf4e4b453112d",
+                "https://git.kernel.org/stable/c/b7b5bd69d5ee9d6ebb8716825ee304423dcc623a",
+                "https://git.kernel.org/stable/c/c3bd61d5f6e84478290dd10ac79f140757388e31",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143540.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143540",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
             "cve_id": "CVE-2026-23456",
             "severity": "high",
             "cvss_score": 8.2,
@@ -62829,6 +63191,55 @@
                 "https://git.kernel.org/stable/c/ea7c82feb7a5365c35e2b0ac1bcb78e312410426",
                 "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143289.json",
                 "https://nvd.nist.gov/vuln/detail/CVE-2026-143289",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143755",
+            "cvss_score": 8.1,
+            "severity": "high",
+            "description": "net: bcm4908_enet: publish the buffer address before OWN",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.12.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/3f554c50c6d635966c9ddbe02d1993d5699e9cfc",
+                "https://git.kernel.org/stable/c/42c1b3464145b5addb796a7bd73e8e4c936e1438",
+                "https://git.kernel.org/stable/c/4d47e6c2f3ceb638d4ea5c21e304b20f526255bd",
+                "https://git.kernel.org/stable/c/9d17158118891921416ca3b7e53d7f04cd12ed36",
+                "https://git.kernel.org/stable/c/e196bf4a580e4073721d4a4e7e46d43384646332",
+                "https://git.kernel.org/stable/c/f52e118b6b94c8e13c6f2b446571eb3e36a3c10a",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143755.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143755",
                 "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
             ],
             "verification_method": "version_match",
@@ -151911,6 +152322,1687 @@
             "offline_supported": true
         },
         {
+            "cve_id": "CVE-2026-143466",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ipv6: Remove IPV6_ADDRFORM.",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "2.6.12"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/31c5ea8a3296e1486ac34bccea452bfe8c0bb1f9",
+                "https://git.kernel.org/stable/c/4856bd8d32c2a0344014e89a39739bb66045f1d1",
+                "https://git.kernel.org/stable/c/a4f8aa1c6107954e29cf400ef94a7faec82149a7",
+                "https://git.kernel.org/stable/c/a7f41d9ea7250eb269b65a3692ea382eb0c6d0d2",
+                "https://git.kernel.org/stable/c/cb723852b70eb2c62029bdcc8bd38f403ae693c9",
+                "https://git.kernel.org/stable/c/f26c1129ba1fbfb6317519f88b9968186faac72c",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143466.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143466",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143471",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ipvs: fix problems during connection deletion",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "5.9.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/485c027641e45ab1aecee9ec55d1b09950aacb77",
+                "https://git.kernel.org/stable/c/5ae07c10854f7ac38da02e8313a59dfcfeb44a61",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143471.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143471",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143475",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "accel/rocket: Fix drm_mm UAF on close vs in-flight job",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.18.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/b06f7929cfc7da77eac093b7079afde864ac40e3",
+                "https://git.kernel.org/stable/c/c3fe8795ecd844d0bf76102217bec01cce01b715",
+                "https://git.kernel.org/stable/c/d3fb99546e1c7032a60b07ef43a628daa8d72017",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143475.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143475",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143477",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ext4: fix OOB memmove in ext4_xattr_set_entry",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "3.8.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0af876c2d5fa29764981823a9f52d78ee56ec1bb",
+                "https://git.kernel.org/stable/c/0edea1dd1df77b9d63237de7d6d7b8add3d569b8",
+                "https://git.kernel.org/stable/c/acf9d854b914544967879982873b0285199a9ac6",
+                "https://git.kernel.org/stable/c/c728831812d81a842c7a928ecb80be9865e1ae28",
+                "https://git.kernel.org/stable/c/e290c77088e6f829f7d1d88c915f2a2fb22241e6",
+                "https://git.kernel.org/stable/c/ed897f2b392cd8025fa4a474eff2575f255bb09f",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143477.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143477",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143480",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "KEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s()",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.11",
+                    "version_start_including": "5.10.260"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.16",
+                    "version_start_including": "5.15.211"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "6.1.177"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.6.144"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.12.95"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.18.38"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.2",
+                    "version_start_including": "7.1.3"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "7.2.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/06fa1f0ae34a1ad0fc4cfd7a6c27cc50f3c5b0d7",
+                "https://git.kernel.org/stable/c/484dc27f031229b374446cf038fa9c7a84d0f725",
+                "https://git.kernel.org/stable/c/5ee4a727f1b7446590ae8e91687f012881625cf0",
+                "https://git.kernel.org/stable/c/690f41183b6f185c7b13addc12ecd55467e1f659",
+                "https://git.kernel.org/stable/c/783438ec8e6f374b4501627031f2ea6829856aed",
+                "https://git.kernel.org/stable/c/bfbe12182d991393b3cd3c04ab990a9197deefa2",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143480.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143480",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143483",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ALSA: timer: Protect the slave instance flags with the timer lock",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "2.6.12"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/8bf8384e53772a1d101989d416a80c8ba01c7266",
+                "https://git.kernel.org/stable/c/8e324d767bdc5ab38b0e1e921e786ff9ea514188",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143483.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143483",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143489",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "i915/vma: use kfree_rcu to make sure vma are freed after a rcu grace period",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.8.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/1514be318a2c3b63503925f375b9b8e74b9ec4c2",
+                "https://git.kernel.org/stable/c/216cbf3c75f888a65998983c989807f917687566",
+                "https://git.kernel.org/stable/c/4034f5cba48c66ee303bb14477bcd114992d8fc0",
+                "https://git.kernel.org/stable/c/4cd3c5bdf16789fc8c8736ed1a1a645b8cecb3b6",
+                "https://git.kernel.org/stable/c/aeeff09016b9b44559f78948cfc622358115dad6",
+                "https://git.kernel.org/stable/c/cde9b2033979d736049271305994eecbb318ec63",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143489.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143489",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143499",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "tracing/user_events: Don't free an event that a dynamic event still references",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "5.18.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0fbdc293697a5d72dc985e533eef5155a1b264cc",
+                "https://git.kernel.org/stable/c/43b5cc736680301e8185ced351dda991db198752",
+                "https://git.kernel.org/stable/c/6cd1d1ac8a8364bc2fa6a1226bbe53ab3c21403b",
+                "https://git.kernel.org/stable/c/727af8c940884d73c55892edcdc08d5230125cd8",
+                "https://git.kernel.org/stable/c/84dd413db690096a021ec71b8ffdad02e5c15455",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143499.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143499",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143527",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "xfs: break layouts before swapping extents",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.0.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0d8026c7ac0c79a8ebe2942a3c3114c06aced734",
+                "https://git.kernel.org/stable/c/53b639d98cd6f77a8c40cfb1cbecd6aac14751b9",
+                "https://git.kernel.org/stable/c/87e3897a271d29263c903ac4e0263c9b0002b5c9",
+                "https://git.kernel.org/stable/c/97fdde935029a67eed0ddb1ec337ed50b11fe84b",
+                "https://git.kernel.org/stable/c/df5bcf221d03157b1c772021c728857a7723ae74",
+                "https://git.kernel.org/stable/c/e3d3e96eae149b738743edbeddea2c2e97f94a27",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143527.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143527",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143528",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "xarray: fix index jumping backwards in xas_find()",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.20.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/090bf8f8d8a9a57cdd54b2581e12be454f50a5fa",
+                "https://git.kernel.org/stable/c/71a7d3598fb27bc7880b3c602da3bc3679383d70",
+                "https://git.kernel.org/stable/c/8a58f3c431944641a9bd4e36fa0f9c6b25c8e3ca",
+                "https://git.kernel.org/stable/c/9d89ac8d10b097bb4a1360b5f310e45b91b95e69",
+                "https://git.kernel.org/stable/c/a4e667346a8d91e629a2ca9affc70dc28978f4a1",
+                "https://git.kernel.org/stable/c/d9e434d3481573ec0a64e298284cd4e1bdee66cb",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143528.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143528",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143532",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.11.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "http://www.openwall.com/lists/oss-security/2026/12/07/3",
+                "https://access.redhat.com/security/cve/cve-2026-143532",
+                "https://agus.red/writeups/tcp-port-hijack/",
+                "https://git.kernel.org/stable/c/19db021238269aa5114408582544c90baa0e3b96",
+                "https://git.kernel.org/stable/c/584d33cbb5e973b76255b66dc5ab17d7e1024e1b",
+                "https://git.kernel.org/stable/c/633461cccef418e791f80c0e5b475437265f5052",
+                "https://git.kernel.org/stable/c/73ff5ef507e68550c04a85df3b21d6cc3dd03e77",
+                "https://git.kernel.org/stable/c/982572c066bc345c5c2d3ea509d8202cc700f619",
+                "https://git.kernel.org/stable/c/f675070191f202010b010160b509a543dd232ae6",
+                "https://kimmo.cloud/CVE-2026-143532/"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143534",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "sctp: do not free a new asoc peeled off while sendmsg slept",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "3.3",
+                    "version_start_including": "3.2.100"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "3.17",
+                    "version_start_including": "3.16.55"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "3.19",
+                    "version_start_including": "3.18.93"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "4.2",
+                    "version_start_including": "4.1.50"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "4.5",
+                    "version_start_including": "4.4.114"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "4.10",
+                    "version_start_including": "4.9.79"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "4.15",
+                    "version_start_including": "4.14.16"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.15.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/26a474ee173efb90a7cd42878ad1dd24a920b56e",
+                "https://git.kernel.org/stable/c/56d07dbcb6e60ef42f917f6c4e104380e8146a30",
+                "https://git.kernel.org/stable/c/818d588609e29941a85b6539ddcdedd542552ca2",
+                "https://git.kernel.org/stable/c/a9bb320fd3496370b1101245a5f3e98d12f07f7d",
+                "https://git.kernel.org/stable/c/c709cb025a7bc6f05e88e3c6a051b3e43876eefa",
+                "https://git.kernel.org/stable/c/f2540da93a113d3f0a70fd0961e00eb849ce8342",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143534.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143534",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143554",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "RDMA/siw: Fix use-after-free in siw_mem_id2obj()",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.3.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/98b50482fa3fd810da7cc7185cc311cf625d803f",
+                "https://git.kernel.org/stable/c/a70672b9b3ac7d8945f67cd199c1bb680d5d5f64",
+                "https://git.kernel.org/stable/c/a9dea1b18aba2fef64de55ba7459c70da71c209e",
+                "https://git.kernel.org/stable/c/c08bef6987987fa20e652963709675943f657552",
+                "https://git.kernel.org/stable/c/e90e990d7bd8bc61368c9b7dfcc973af5a46daea",
+                "https://git.kernel.org/stable/c/f2661bf43133a82c03fae4fa214620a1cbbd3c8d",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143554.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143554",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143556",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "mm/mmu_gather: flush pending references early before the folio limit",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "4.8.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/317bd7d28b248fd4d4e14614d7c30b17a36ef4d7",
+                "https://git.kernel.org/stable/c/84e1b13832a5b501ac5699f238fbcdf29090716d",
+                "https://git.kernel.org/stable/c/857f77fbcc101bafda32d7c66c6e36c2ca1aa674",
+                "https://git.kernel.org/stable/c/ba22d2f7959dc26cf9f8063bc16b557b32a552b6",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143556.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143556",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143557",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "mm/gup: limit pagecache folio refcount when grabbing references",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "4.8.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/2d9bcd380585abc436f055fbb618b34f98882004",
+                "https://git.kernel.org/stable/c/322a32c7077e68120e093cba57bf82d76eda285d",
+                "https://git.kernel.org/stable/c/423b36750eabe1403f4782cb6d6a9dd5a7c83b86",
+                "https://git.kernel.org/stable/c/dccd7fc8df96f61960b3b5588c497331c303d35e",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143557.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143557",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143558",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "mm: limit pagecache folio refcount when splicing into pipes",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "4.8.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/1c10155fa2da6da43eefc383f0217e84943cc39c",
+                "https://git.kernel.org/stable/c/4a5ea8b18be1aa2dd2ad5ea51d5023d320397265",
+                "https://git.kernel.org/stable/c/c6c9a4c1c9a1669693330205cb9d86fafd3cf235",
+                "https://git.kernel.org/stable/c/d7c80777257153f548025a80b01ca15fb80718d3",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143558.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143558",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143559",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "mm: limit pagecache folio refcount when mapping pages",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "4.8.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/26b8f029ce5224dd5c5f45a4bc964a209c259914",
+                "https://git.kernel.org/stable/c/33bd8d2b188eae1684334c09bf1342b3001243e7",
+                "https://git.kernel.org/stable/c/5cb5dac29f4bda259862e88338ef7e144af7d5fb",
+                "https://git.kernel.org/stable/c/a7785ea6e9fc029b14a27ce5e0cbe225c20077ec",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143559.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143559",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143561",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "mm/userfaultfd: fix PTE table overruns in UFFDIO_MOVE",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.18.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/169169e26ab498e4a3ee07313e986176f4bc52f0",
+                "https://git.kernel.org/stable/c/5336ba67fe2be6a01fd0282a9c42c763d28665e6",
+                "https://git.kernel.org/stable/c/56750a273f987bae8f4193cabe2f537fa723b6a0",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143561.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143561",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143568",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "mm/filemap: stop fault-around when the walk steps back",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.17.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/02f21fa5697e185b9128e177ec15720b16a7b454",
+                "https://git.kernel.org/stable/c/0e232fc482aec83ff437cbbce7ea5e50963eee61",
+                "https://git.kernel.org/stable/c/1daab7958a994dcc007012205a864c2c655ac926",
+                "https://git.kernel.org/stable/c/aa524b07c9846f36e9dc2846143ca5a375fc2cbd",
+                "https://git.kernel.org/stable/c/cf5518aa1832d82b391ac2492863ae6a7315827c",
+                "https://git.kernel.org/stable/c/e2205802df0a1f26ab13202a2b674c389c4ec5a2",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143568.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143568",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143571",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "KVM: PPC: Book3S HV: Take SRCU read lock around kvmppc_h_page_init() call",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0604ef30f356502d351d32b3d033547bc5621ad5",
+                "https://git.kernel.org/stable/c/679977d5de9695b6573cd66bc9c515931add78c8",
+                "https://git.kernel.org/stable/c/88ea7944327322f23fdc307c71ac140357e9b34a",
+                "https://git.kernel.org/stable/c/b04be22bf6ea06b92bff7850328a8057b8d964ae",
+                "https://git.kernel.org/stable/c/b4330e8abfad2f16934f5e4a612485bfda8e27b1",
+                "https://git.kernel.org/stable/c/e9080fde9a94605ed9102b6a42a915baf536a61e",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143571.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143571",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143578",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ipvs: ftp: skip conntrack templates in ip_vs_ftp_out",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "2.6.37"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/4656934d460da68382cf91766a1ff2d0610554ae",
+                "https://git.kernel.org/stable/c/6151ea8582873cf540e9b52802056ab15a432e40",
+                "https://git.kernel.org/stable/c/7dc2917a7e7c3cac7f4233371192eac0f4315653",
+                "https://git.kernel.org/stable/c/8cb23a852e66f43927556702280ccda9e2e71e2f",
+                "https://git.kernel.org/stable/c/b16e25c8628070b1bc60512f5fe3215493117af9",
+                "https://git.kernel.org/stable/c/db41da20247105bdd0b06ca9d615a665850da57f",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143578.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143578",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143604",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "fuse: fix possible UAF in fuse_direntplus_link()",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "4.20",
+                    "version_start_including": "4.19.305"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.5",
+                    "version_start_including": "5.4.257"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.11",
+                    "version_start_including": "5.10.195"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.16",
+                    "version_start_including": "5.15.132"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.2",
+                    "version_start_including": "6.1.54"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6",
+                    "version_start_including": "6.5.4"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.6.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/460f141e39db3aca5e2f626aa11c798c02f1729c",
+                "https://git.kernel.org/stable/c/7c3ceff79a9f927415a14ef06958eb3526c19714",
+                "https://git.kernel.org/stable/c/9191c2c1a76a759ac97be72481fdd4f9e920c902",
+                "https://git.kernel.org/stable/c/ac9bf7f0a618127e42cce5da062d791be81216f8",
+                "https://git.kernel.org/stable/c/f605929a6cba99c71c5f2da575f084f99e8f51c5",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143604.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143604",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143624",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ASoC: qcom: q6asm-dai: reject compress rings larger than the DMA buffer",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.10.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/4c15e549b7ad03183d10826da91e9ddc207a02cd",
+                "https://git.kernel.org/stable/c/58a7cbcafd012ff0cc249daa993be52cf835e466",
+                "https://git.kernel.org/stable/c/598a6d0848fa82025c8b5614349dc11e0698153e",
+                "https://git.kernel.org/stable/c/a64452374a4befaf563b33eaa0cbc7b1a043a7e5",
+                "https://git.kernel.org/stable/c/b1bd1a281dc123c8ecec45eadba25a04addb3174",
+                "https://git.kernel.org/stable/c/fb1959f1456f34c4422d8b640b5e38c072c177c7",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143624.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143624",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143632",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/vmwgfx: validate command body sizes before parsing",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "2.6.33"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/06069d6d650dbef746eb933e2f4fbfc686b6d330",
+                "https://git.kernel.org/stable/c/2920b46fd2a7b672b9ace7f4cf0415c30bec3da0",
+                "https://git.kernel.org/stable/c/aaa1261097030f1a16dd9e1a67d98ffdcdb3bbac",
+                "https://git.kernel.org/stable/c/ac9769dfe88e8d9a9591a47aa7b27697fa0da174",
+                "https://git.kernel.org/stable/c/beea53d7329f742a90c14efbede674f2aadf4c2a",
+                "https://git.kernel.org/stable/c/ed9b2fef7d9009add6c2c0c3fb9b34d26d6a1b44",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143632.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143632",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143633",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/vmwgfx: validate backup buffer size in command buffer processing",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "3.14.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/4968e6ac515caeab2ae94f2b818a51228ac81ba8",
+                "https://git.kernel.org/stable/c/c1e6267b9dd3e04f9dc29e500414cc4fc237dec1",
+                "https://git.kernel.org/stable/c/e757563f50deffbf1ec2a4e54b54f17359ac68ef",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143633.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143633",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143645",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/amdkfd: wait for the queue quiesce in concurrent SVM evictions",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "5.14.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/1ccd377376d705ab2a0c84d9b0113695e0acdc00",
+                "https://git.kernel.org/stable/c/37167b2b62de47700f848eba2893ff1894c36be3",
+                "https://git.kernel.org/stable/c/8c417209754a9d2cd8dc1e78c0dfadefd0ad0e82",
+                "https://git.kernel.org/stable/c/e180d51f2165aaba9b2461ef1139c86196767ec4",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143645.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143645",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143647",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/amdkfd: Don't reuse a VRAM page that is still referenced",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "5.14.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0ca316d0f9ed79ed44a01c6422c44c7f76c26b5a",
+                "https://git.kernel.org/stable/c/16b4979b346545d9531072a897df64f6437b7c64",
+                "https://git.kernel.org/stable/c/8cd5429d429eced2441173b3306f7e137a4dc31f",
+                "https://git.kernel.org/stable/c/c7f095ca9a985d7c0ce01736842ede5b4cadfbdf",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143647.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143647",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143650",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/amdkfd: Acquire buffers in CRIU queue restore (again)",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.12.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/37820a7c716636b6ea499cc73875617886f4377f",
+                "https://git.kernel.org/stable/c/5a56f10d99d03a2d90da54f578caa609a8517aaf",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143650.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143650",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143651",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/amdgpu: wait for tlb flush before freeing BO",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.16.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/11f1080ba1bd3df2b2539dab878b3e2a0a89681f",
+                "https://git.kernel.org/stable/c/51c384728e5a598e3261bf1187a500717e34b436",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143651.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143651",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143654",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/amdgpu: Fix VCE buffer size check for DPB and input surface",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/3e635fdfc4cd39c0630f4a0e3186e2776beaa9a8",
+                "https://git.kernel.org/stable/c/5938bc6537048ef3b88213067ffb860d09d6429c",
+                "https://git.kernel.org/stable/c/87a841d8c0b711519fb76e2412bb293743f602bd",
+                "https://git.kernel.org/stable/c/8eeaee8af39b8e8ac5e7f241db464bfd2163ce4a",
+                "https://git.kernel.org/stable/c/bb5be56959937d0c97b91bbb152372dadeb20d09",
+                "https://git.kernel.org/stable/c/f0013739987c65425a49a9715fc9b0f686eb7fa3",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143654.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143654",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143655",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/amdgpu: fix TLB invalidation fence handling v4",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.10.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/317dab6ac8d0dfd2e1c99f6b565a44713f10d8fb",
+                "https://git.kernel.org/stable/c/566ed98e48be75a76eea34745815a51ba36687a8",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143655.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143655",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143661",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/sched: Ensure stopped entity cannot be re-added to the run-queue",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/38880ddda2d8b6bd62c63cd753f730b063980fa1",
+                "https://git.kernel.org/stable/c/7e2645d5c05ac03f240685fe76a2c04733d36a1a",
+                "https://git.kernel.org/stable/c/b84bd340106a240800fbc5b1ca4fa2eeed107cfc",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143661.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143661",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143669",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "bpf: Reject kernel threads in bpf_task_work_schedule()",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.18.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/29907ceae7d5babfe47dc4018e8bb04f27ee6198",
+                "https://git.kernel.org/stable/c/32a49b6067e09f8f013e1d9d50332cebd84711ea",
+                "https://git.kernel.org/stable/c/3c625090b46b0d683112465a07d95bf5ff71174f",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143669.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143669",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143724",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ASoC: fsl_asrc_m2m: allow only one task at a time per stream",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.14.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/8cc9483dba79589e618735281afd3fcd1d552b63",
+                "https://git.kernel.org/stable/c/f0277994dbd09cc45d600c2f86cbfde9c17c6fcf",
+                "https://git.kernel.org/stable/c/f7f82fa586a96085ef09e21e29953af4187171ac",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143724.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143724",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143725",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ASoC: fsl_easrc: fix context ownership on repeated hw_params",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.8.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0a42f3fcfc8f1051739c2c4f88cd9b026946e182",
+                "https://git.kernel.org/stable/c/a8da2b929a209bd9cd25bbc308b09c5450e714e4",
+                "https://git.kernel.org/stable/c/e8b3bab439cf07c1ef69b2d253f09afe6f0c06e9",
+                "https://git.kernel.org/stable/c/f1d951e88699825a4ed490484c00979641cb2f10",
+                "https://git.kernel.org/stable/c/f50dfefe6d4dd8cf5e826353de21228b9f073e68",
+                "https://git.kernel.org/stable/c/fb6030d008033437e55fe442b5ea359a817a18cb",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143725.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143725",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143726",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ASoC: fsl_asrc: fix pair ownership on repeated or failed hw_params",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "3.17.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0d1491d2b85330435623ad14be83d2d2f8c5662b",
+                "https://git.kernel.org/stable/c/294c7ef97b2633a198a9aec15a7d2669a2748d70",
+                "https://git.kernel.org/stable/c/7aa52274138ecca6c9bc5ada97b6239dd7f5f2ca",
+                "https://git.kernel.org/stable/c/bafd7f07f398dda0ab4ae2ab8d265cabf0b9cc25",
+                "https://git.kernel.org/stable/c/d2f41139f27cfdee726b368d57c38107f6db0611",
+                "https://git.kernel.org/stable/c/fbeac9352de6584bd5eb7c23d2f224339772c992",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143726.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143726",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143727",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "ASoC: fsl_asrc_m2m: fix out-of-bounds write when draining the output FIFO",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.14.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/6b3f779dcac4ea16e232019b68650395ad55f5a2",
+                "https://git.kernel.org/stable/c/7d48c7f9455d9132ea8032f632cd8994982bb6ef",
+                "https://git.kernel.org/stable/c/81dc34a2b0fd2b56b16af05493908ad7ff872781",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143727.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143727",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143744",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "net/mlx5e: Release FIB event work flows before dropping RTNL",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.12.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0bcd58878ddeccdb58afca8ee83ff6264c879189",
+                "https://git.kernel.org/stable/c/14f5c73a90ea560f33e5371066c1ce685d9c60ab",
+                "https://git.kernel.org/stable/c/bfccb4e44e4725270ccef366078d7b6063920ff3",
+                "https://git.kernel.org/stable/c/cded972e7264a28fe85043ee9f1700639eeb4df2",
+                "https://git.kernel.org/stable/c/d24ba3abc9c0aef6e9c4225b3ba743b284621403",
+                "https://git.kernel.org/stable/c/e4a07c2da82e0a051d76f7c909d5baa2db31da76",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143744.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143744",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-145898",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "drm/msm/gem: Disallow nr_bos for VM_BIND contexts",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.17.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/02f598dcae1eda8840b87308629ca248385f3806",
+                "https://git.kernel.org/stable/c/b3b44f7508c7f01273ba773595b7787883ceb4e0",
+                "https://git.kernel.org/stable/c/dcd87dc05d097b7f7392998936c0422a9e4b1a3a",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/145xxx/CVE-2026-145898.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-145898",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-145906",
+            "cvss_score": 7.8,
+            "severity": "high",
+            "description": "firmware: arm_scmi: imx: Validate MISC control response size",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.12.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/1cc0bdb01b4b3603f3f44c445c987be6b1ab9a00",
+                "https://git.kernel.org/stable/c/3ce9522a96df1e18adda21a300045cfff682347e",
+                "https://git.kernel.org/stable/c/4e3652a0ac715ba7387b072b72eaff76e761aaf9",
+                "https://git.kernel.org/stable/c/ef2b84a191778ac4db5afbe5115c35faba36ab9d",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/145xxx/CVE-2026-145906.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-145906",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
             "cve_id": "CVE-2026-17523",
             "cvss_score": 7.8,
             "severity": "high",
@@ -203704,6 +205796,55 @@
             "offline_supported": true
         },
         {
+            "cve_id": "CVE-2026-143598",
+            "cvss_score": 7.7,
+            "severity": "high",
+            "description": "gpio: virtio: bound the line names block by its configured size",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.15.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/35d989343d0e22de19ac004855c40854a49979d6",
+                "https://git.kernel.org/stable/c/408ae5857fd399c09ff39e169263cbb39a5716f4",
+                "https://git.kernel.org/stable/c/74aee8e06277df39ec10ed043bae0ed5b7a83864",
+                "https://git.kernel.org/stable/c/e24d27a916b93612ac786e77a5937bf17517be2a",
+                "https://git.kernel.org/stable/c/e6853085f9fc0318663cfd638eaa1c0f39fd390d",
+                "https://git.kernel.org/stable/c/ffa1ccb668bfa3b26a282bed00aff900c7f2682c",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143598.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143598",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
             "cve_id": "CVE-2026-19499",
             "cvss_score": 7.7,
             "severity": "high",
@@ -220740,6 +222881,26 @@
             "offline_supported": true
         },
         {
+            "cve_id": "CVE-2026-120667",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "Issue summary: An application that parses a maliciously crafted DER CRL, certificate or CSR from a buffer larger than 4 GiB may trigger a heap buffer overflow when OpenSSL re-encodes the item's cached encoding.  Impact summary: An attacker who supplies a crafted CRL, certificate or CSR to an application that parses untrusted DER from a buffer larger than 4 GiB causes a heap out-of-bounds write of attacker-controlled data, crashing the process: Denial of Service.  CWE: CWE-787: Out-of-bounds Write  Description: ASN1_item_i2d() encodes an item in two passes, sizing the buffer first and writing it second. For an item with a cached DER encoding, ossl_asn1_enc_restore() reports that length through an int while copying the full long. A cached encoding longer than INT_MAX is reported truncated, so the caller allocates a small buffer and the second pass copies the whole span into it.  The cache is kept for the signed parts of CRLs, certificates and CSRs. Parsing a CRL reaches it: d2i_X509_CRL(",
+            "affected_software": [
+                {
+                    "name": "openssl",
+                    "version_end_excluding": "3.6.5-2"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://security-tracker.debian.org/tracker/CVE-2026-120667"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
             "cve_id": "CVE-2026-121482",
             "cvss_score": 7.5,
             "severity": "high",
@@ -222291,6 +224452,276 @@
             "offline_supported": true
         },
         {
+            "cve_id": "CVE-2026-143507",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "scsi: target: iscsi: Check for existing sessions only after authentication",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "3.1.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0de8dc44cf5f0cb6f76e0d512397a7684c90a243",
+                "https://git.kernel.org/stable/c/17738e8bb3cc40f2197bf8857f78a2e0016c6145",
+                "https://git.kernel.org/stable/c/3ba55540ce15d6a7810a8820204f7fbbecfa872c",
+                "https://git.kernel.org/stable/c/48d3b732e5ad3fffe74e033d9a3cf47ebaa314b0",
+                "https://git.kernel.org/stable/c/be1064825b714218a7f1069fc87a8bab16e3f227",
+                "https://git.kernel.org/stable/c/ce1411700946fee25d55d706bf01c288b7bb1313",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143507.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143507",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143510",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "nvmet: zero the entire Get Log Page transfer buffer",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "4.19.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/61a535bf04c9be6995fd56c865a8c47327407236",
+                "https://git.kernel.org/stable/c/7b51a8248888b3821c33b7ca71c0e63b492abc41",
+                "https://git.kernel.org/stable/c/ad606ae5635b68e324005aaa06421be752619dab",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143510.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143510",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143517",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "nvme: stop asynchronous event work before ANA teardown",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.19.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/042903c6f291498a9f5d693ba7989a978993c154",
+                "https://git.kernel.org/stable/c/8157d244962fdd7ad2b4903b440d0d4dae911985",
+                "https://git.kernel.org/stable/c/9b657c565984f28976b1e471e3ce2f81cc269238",
+                "https://git.kernel.org/stable/c/d6bd0fa31b6064d6ea3f99813703af1b629b9b10",
+                "https://git.kernel.org/stable/c/d94074446ad4873fb0f992d855a915a7d7f6bd50",
+                "https://git.kernel.org/stable/c/dc8cce854f5ddd3b55ce8d9f12d2bf80a352507f",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143517.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143517",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143552",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "RDMA/srpt: reject zero-length buffer descriptors",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/252fc17ff4fbc2c6ead5e2f9404c9d0c490f0965",
+                "https://git.kernel.org/stable/c/2f08d9f3b177e4edfc2b68379d2ff8156b619d61",
+                "https://git.kernel.org/stable/c/7199a0502c7818a56193ac24d05397bc99eb150c",
+                "https://git.kernel.org/stable/c/7b15d76fa2374df54724817d215b0f4919926379",
+                "https://git.kernel.org/stable/c/a38e41b2e4c7fc091d3730931fd65314de7867c1",
+                "https://git.kernel.org/stable/c/bda7eb4891c6069a574dda0ceac350c219bb5305",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143552.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143552",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143757",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "net: bcm4908_enet: fix the TX ring wrap",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.12.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/3fa7056ce19efcd9a1b73d7bb529c1b0843cfd7f",
+                "https://git.kernel.org/stable/c/4f8b1a7cf7548ebefae959486c3acc33799d1116",
+                "https://git.kernel.org/stable/c/54b83e34b4b56466bcadb609d76fa9f1e50162ac",
+                "https://git.kernel.org/stable/c/77cb56083cabc36de9bb95d7f90695b1784f77cb",
+                "https://git.kernel.org/stable/c/f335e5c937ea18a3e338094402800c51223cc928",
+                "https://git.kernel.org/stable/c/f698fb18903947a2927de829bc5c6397d99261a2",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143757.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143757",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143777",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "Bluetooth: SMP: Serialize link key updates from smp_notify_keys()",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "3.19.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/8cc94f3e103bee58e4aabd3e2f53ddf8657e911f",
+                "https://git.kernel.org/stable/c/bd5b45b9b8f09f057f97639165e1782bfb137535",
+                "https://git.kernel.org/stable/c/dbb781f88b567079dd6bb838623cb2df95b63632",
+                "https://git.kernel.org/stable/c/e428ab70fb3398e835e5d70ba4839e7c06583b83",
+                "https://git.kernel.org/stable/c/f9d9cefb615425b5267da071ae33d821b92ee183",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143777.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143777",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
             "cve_id": "CVE-2026-14456",
             "cvss_score": 7.5,
             "severity": "high",
@@ -222324,6 +224755,55 @@
             "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
             "references": [
                 "https://security-tracker.debian.org/tracker/CVE-2026-14457"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-145913",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "pNFS: avoid repeatedly cancelling I/O for the same lseg",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "6.1.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/2f9d0250e7bbfec96e82b863bc92ca73e1cf52fd",
+                "https://git.kernel.org/stable/c/4835e20b9eeb2698d6eab8dbb1de5e53907a59d2",
+                "https://git.kernel.org/stable/c/5ab4fd00004941205d388e324adf95d45b68d368",
+                "https://git.kernel.org/stable/c/6e4619d07814c628af6cb8f7c5e4ad8f73a1d5f1",
+                "https://git.kernel.org/stable/c/9e28836b480c66cca4c3d391177f5b3a50927f7d",
+                "https://git.kernel.org/stable/c/c2a24afd9ab8fbf19f416696d53e60faf7d1f344",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/145xxx/CVE-2026-145913.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-145913",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
             ],
             "verification_method": "version_match",
             "verification_engine": "osv_version_range",
@@ -238158,6 +240638,52 @@
             "offline_supported": true
         },
         {
+            "cve_id": "CVE-2026-143546",
+            "cvss_score": 7.3,
+            "severity": "high",
+            "description": "riscv: mm: reserve the DTB before scanning reserved memory",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.16",
+                    "version_start_including": "5.15.110"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.2",
+                    "version_start_including": "6.1.27"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.3",
+                    "version_start_including": "6.2.14"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.3.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/7ef9a99128e820bfb525e94109d6bdb785d9506c",
+                "https://git.kernel.org/stable/c/e846646f400ad0abac4232cca5c8812db8d020f6",
+                "https://git.kernel.org/stable/c/fc91dacd0c2b4f9ca7e0ce30016f5aee6256cba5",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143546.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143546",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
             "cve_id": "CVE-2026-23161",
             "cvss_score": 7.3,
             "severity": "high",
@@ -253271,6 +255797,148 @@
                 "https://git.kernel.org/stable/c/f1162e55f23bb9a287dd5cc70cff411fb0480ccc",
                 "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143465.json",
                 "https://nvd.nist.gov/vuln/detail/CVE-2026-143465",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143493",
+            "cvss_score": 7.1,
+            "severity": "high",
+            "description": "tracing: Take trace_access_lock() in tracing_buffers_ioctl()",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.10.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/2891516d90b4dc9d41aa55fde08882e40c7c0336",
+                "https://git.kernel.org/stable/c/334481e7027f66892a4d2f12c8a5d1476a2637d2",
+                "https://git.kernel.org/stable/c/363b93ded11c04bac5b92eee041f6ded0a18966c",
+                "https://git.kernel.org/stable/c/c4e0e701ecdd4fdfd4205ff54221cb8727aea175",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143493.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143493",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143575",
+            "cvss_score": 7.1,
+            "severity": "high",
+            "description": "ipvs: validate cport in received sync records",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "2.6.14"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/1d1e8bc81f790a48cd643b1b1762de43334d4f14",
+                "https://git.kernel.org/stable/c/2a9112bcae65ef1238a377f8af03e153643161d8",
+                "https://git.kernel.org/stable/c/5cec635c76b2ec72a831c979ac4eb5fd78d84ec8",
+                "https://git.kernel.org/stable/c/88c2055bbd88a1907a63a9cf58fab2229c2ed737",
+                "https://git.kernel.org/stable/c/c6269f9102bbd8a390b13ed8e8d7c9f91eb7ee02",
+                "https://git.kernel.org/stable/c/d94c14081dcf1d7e4197e8b9acf269cfd9b81197",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143575.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143575",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143636",
+            "cvss_score": 7.1,
+            "severity": "high",
+            "description": "drm/vmwgfx: keep cursor mappings and pins with each plane state",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.16.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/556271f0ade9d3f1ed0a386f29d3363be294c1fc",
+                "https://git.kernel.org/stable/c/85fd18d90777bd5fe28f4e1fde2abe1d1ead8b35",
+                "https://git.kernel.org/stable/c/b1cf62e367349ea5be71b04a76c79aceead40555",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143636.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143636",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-145907",
+            "cvss_score": 7.1,
+            "severity": "high",
+            "description": "firmware: arm_scmi: imx: Track copied syslog words",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "7.0.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/3baf579ba76613f65b03f43a2f2642340e5fb717",
+                "https://git.kernel.org/stable/c/8ae943719f4c697db76689335286d7911e58af74",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/145xxx/CVE-2026-145907.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-145907",
                 "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
             ],
             "verification_method": "version_match",
@@ -270236,6 +272904,316 @@
                 "https://git.kernel.org/stable/c/f534116da01c1dac9a5484df439b6ffabb02ae90",
                 "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143196.json",
                 "https://nvd.nist.gov/vuln/detail/CVE-2026-143196",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143580",
+            "cvss_score": 7.0,
+            "severity": "high",
+            "description": "net/tls: serialize context removal in tls_device_down()",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.11",
+                    "version_start_including": "5.10.135"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.16",
+                    "version_start_including": "5.15.59"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "5.19",
+                    "version_start_including": "5.18.16"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.19.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/1ad9d6ea5cddae5a6ca78985248f9054cd3f7eb0",
+                "https://git.kernel.org/stable/c/4fb77280d8b863bd70ed8284bf8ad0d0daf2f81a",
+                "https://git.kernel.org/stable/c/52430a699ceb8fa272e2cd00edffb2f876b152f9",
+                "https://git.kernel.org/stable/c/5c44e08a99ec75c3c8639a1f098b3fbde79eec77",
+                "https://git.kernel.org/stable/c/81c8333141b9aa465d98bb4c035284556e699701",
+                "https://git.kernel.org/stable/c/f888d4fc094445802bbd58cc257576120c5f0af5",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143580.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143580",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143584",
+            "cvss_score": 7.0,
+            "severity": "high",
+            "description": "iommufd: fix cleanup when adding memfd folio pins fails",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/4dc1bf0097e3f6530facf62dfe8d3ff19a962592",
+                "https://git.kernel.org/stable/c/b8ba6cc9943222676d46ac77d3d3de2685a55bf8",
+                "https://git.kernel.org/stable/c/c4383576e580e6f8f7d8134a3d4efb9d39117bdd",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143584.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143584",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143639",
+            "cvss_score": 7.0,
+            "severity": "high",
+            "description": "drm/vmwgfx: do not hand the embedded sg_table to the PRIME core",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "5.17.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/030e6d11d3e5eb7328f7a3e8177737a4b1c30654",
+                "https://git.kernel.org/stable/c/316329b5f3497339b8c3e9238ab12aa4e464cd92",
+                "https://git.kernel.org/stable/c/3826768897dacd3501bfa42dc800f13d7701bac5",
+                "https://git.kernel.org/stable/c/48401cbf1a6a5c77d09d4e053a4980731372d4e1",
+                "https://git.kernel.org/stable/c/59b991e87da676ed514826135b867e84b65bffa6",
+                "https://git.kernel.org/stable/c/72f5f3bd8e41b83a7856bec86dcd62e29cf51b04",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143639.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143639",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143646",
+            "cvss_score": 7.0,
+            "severity": "high",
+            "description": "drm/amdkfd: keep the DMA addresses of a range intact if splitting fails",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "5.14.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0709d2b09bb372022731320e4e48a5dd2224db55",
+                "https://git.kernel.org/stable/c/243660e5e967b8c0499970ff6db8d01a78c5c3e2",
+                "https://git.kernel.org/stable/c/63b42ad2fdd371ae4a86658295943d60a86a519b",
+                "https://git.kernel.org/stable/c/e3e98b37d2d16bb8df80d390d8403626cb638546",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143646.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143646",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143718",
+            "cvss_score": 7.0,
+            "severity": "high",
+            "description": "bpf: Let the bpf_fastcall boundary cover the longest pattern",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.12.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/1885197a1d1aead3fa71e2c1df3cd46cbe33c41e",
+                "https://git.kernel.org/stable/c/43790e429388a70f16a5b552562f3be37a62b21b",
+                "https://git.kernel.org/stable/c/95d366cb57752fb8821488676f607ebd0050fa9e",
+                "https://git.kernel.org/stable/c/eed58a506a1c7390d8073166d84943339cdcc10f",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143718.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143718",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143741",
+            "cvss_score": 7.0,
+            "severity": "high",
+            "description": "net/mlx5: DR, Fix out-of-bounds write when sync to HW fails",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/0e56ff4441eea333bfbfeff86ef39038f6e8c378",
+                "https://git.kernel.org/stable/c/181579d9b29ceb4e1b79bc3511b1970ffa3b9d22",
+                "https://git.kernel.org/stable/c/9a4e7d30ecfca8ae88b4062be68013ad7bdbbeae",
+                "https://git.kernel.org/stable/c/d45d96f91cfec6cf60baaa855f3b70c522a24a2b",
+                "https://git.kernel.org/stable/c/ded75446814faf71094423d3d7c62ce13cdad2fc",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143741.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-143741",
+                "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-145903",
+            "cvss_score": 7.0,
+            "severity": "high",
+            "description": "irqchip/gic-v4: Clear the domain and fwnode pointers after freeing them",
+            "affected_software": [
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.1.194",
+                    "version_start_including": "4.14.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.6.164",
+                    "version_start_including": "6.2.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.12.121",
+                    "version_start_including": "6.7.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "6.18.67",
+                    "version_start_including": "6.13.0"
+                },
+                {
+                    "name": "linux",
+                    "version_end_excluding": "7.3.8",
+                    "version_start_including": "6.19.0"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://git.kernel.org/stable/c/7010546a0e01389cde36de4a3269b9e9e378c9c7",
+                "https://git.kernel.org/stable/c/85185ae837f42ae6a51918f0998c5ee45b14a8c9",
+                "https://git.kernel.org/stable/c/861bebd1fac5f5a25c11e40aec3c3291542045d1",
+                "https://git.kernel.org/stable/c/99b16eb7d51cfc554b8e3aee16d17772873edcae",
+                "https://git.kernel.org/stable/c/a317bbbbe7ed0e1a19e6f098f6fbd363d9c89499",
+                "https://git.kernel.org/stable/c/f09ae23fa156695cc862066b4464798349225e23",
+                "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/145xxx/CVE-2026-145903.json",
+                "https://nvd.nist.gov/vuln/detail/CVE-2026-145903",
                 "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
             ],
             "verification_method": "version_match",
