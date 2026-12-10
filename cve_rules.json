@@ -1,8 +1,8 @@
 {
     "meta": {
         "version": "1.0.0",
-        "total_rules": 9530,
-        "last_updated": "2026-12-09",
+        "total_rules": 9531,
+        "last_updated": "2026-12-10",
         "filter": {
             "year_gte": 2016,
             "cvss_v3_gte": 7.0
@@ -36999,6 +36999,30 @@
                 "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/143xxx/CVE-2026-143786.json",
                 "https://nvd.nist.gov/vuln/detail/CVE-2026-143786",
                 "https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-143951",
+            "cvss_score": 8.8,
+            "severity": "high",
+            "description": "A flaw was found in libdbus. When a system service uses libdbus as its D-Bus client library and makes a method call, a local attacker can predict the serial number of that call and send a forged reply as a unicast signal message with a REPLY_SERIAL header. libdbus may treat that forged message as a legitimate reply. Depending on the service, this can allow bypass of authorization checks such as polkit and lead to privilege escalation or loss of confidentiality and integrity.",
+            "affected_software": [
+                {
+                    "name": "dbus",
+                    "version_end_excluding": "1.14.10-1~deb12u2"
+                },
+                {
+                    "name": "dbus",
+                    "version_end_excluding": "1.16.6-0+deb13u1"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://security-tracker.debian.org/tracker/CVE-2026-143951"
             ],
             "verification_method": "version_match",
             "verification_engine": "osv_version_range",
