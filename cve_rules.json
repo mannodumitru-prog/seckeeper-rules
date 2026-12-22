@@ -1,8 +1,8 @@
 {
     "meta": {
         "version": "1.0.0",
-        "total_rules": 9606,
-        "last_updated": "2026-12-17",
+        "total_rules": 9609,
+        "last_updated": "2026-12-22",
         "filter": {
             "year_gte": 2016,
             "cvss_v3_gte": 7.0
@@ -227227,6 +227227,46 @@
             "offline_supported": true
         },
         {
+            "cve_id": "CVE-2026-149763",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_syslog_sudo() NULL dereferences, dropping sessions and blocking sudo clients.",
+            "affected_software": [
+                {
+                    "name": "sudo",
+                    "version_end_excluding": "1.9.16p2-3+deb13u8"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://security-tracker.debian.org/tracker/CVE-2026-149763"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-150135",
+            "cvss_score": 7.5,
+            "severity": "high",
+            "description": "Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server. Attackers can send an AlertMessage followed by two AcceptMessages, or an AcceptMessage and RejectMessage, on one connection to trigger strdup on a NULL iolog_path, stopping central sudo log collection.",
+            "affected_software": [
+                {
+                    "name": "sudo",
+                    "version_end_excluding": "1.9.16p2-3+deb13u8"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://security-tracker.debian.org/tracker/CVE-2026-150135"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
             "cve_id": "CVE-2026-1519",
             "severity": "high",
             "cvss_score": 7.5,
@@ -276386,6 +276426,26 @@
                 "https://git.kernel.org/stable/c/f95711b30434c0dfc71ba11ca1cd440c3103d985",
                 "https://github.com/CVEProject/cvelistV5/tree/main/cves/2026/146xxx/CVE-2026-146233.json",
                 "https://nvd.nist.gov/vuln/detail/CVE-2026-146233"
+            ],
+            "verification_method": "version_match",
+            "verification_engine": "osv_version_range",
+            "verification_safety": "version_probe",
+            "offline_supported": true
+        },
+        {
+            "cve_id": "CVE-2026-155918",
+            "cvss_score": 7.0,
+            "severity": "high",
+            "description": "Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerability that allows local users to bypass site Defaults settings because sudo_sss_getdefs() treats failed SSSD cn=defaults queries as non-fatal. Users with an SSSD sudo rule can freeze their sudo process via the cgroup v2 freezer until sssd_sudo drops the connection, losing runas_default and running commands as root.",
+            "affected_software": [
+                {
+                    "name": "sudo",
+                    "version_end_excluding": "1.9.16p2-3+deb13u8"
+                }
+            ],
+            "remediation": "请升级受影响组件至厂商发布的已修复安全版本，并结合发行版安全公告确认回移补丁状态。",
+            "references": [
+                "https://security-tracker.debian.org/tracker/CVE-2026-155918"
             ],
             "verification_method": "version_match",
             "verification_engine": "osv_version_range",
